@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Akhil Bisht 👋
 
-<!--
-**akhilbisht208-creator/akhilbisht208-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science Undergraduate | Aspiring Software Engineer
 
-Here are some ideas to get you started:
+I'm a B.Tech CSE student specializing in AI & Data Science, interested in software development, problem-solving, and emerging technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Interests
+- C++
+- Python
+- Data Structures & Algorithms
+- Artificial Intelligence
+
+### 🚀 Currently Working On
+- Strengthening my DSA fundamentals.
+- Improving problem-solving skills.
+- Practicing C++ programming.
+- Building projects and exploring new technologies.
+
+### 📂 My Learning Repositories
+- Python Learning
+- C Programming
+- C++ Programming
+- Data Structures & Algorithms
+
+### 🎯 My Goal
+To become a skilled software engineer by continuously learning, building, and solving real-world problems.
+
+---
+
+*Learn consistently. Build continuously. Improve every day.*
