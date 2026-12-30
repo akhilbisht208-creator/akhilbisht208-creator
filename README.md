@@ -17,10 +17,11 @@ I'm a B.Tech CSE student specializing in AI & Data Science, interested in softwa
 - Building projects and exploring new technologies.
 
 ### 📂 My Learning Repositories
-- Python Learning
-- C Programming
-- C++ Programming
-- Data Structures & Algorithms
+
+- [Python Learning](https://github.com/akhilbisht208-creator/python-learning)
+- [C Programming](https://github.com/akhilbisht208-creator/c-learning)
+- [C++ Programming](https://github.com/akhilbisht208-creator/cpp)
+- [Data Structures & Algorithms](https://github.com/akhilbisht208-creator/DSA)
 
 ### 🎯 My Goal
 To become a skilled software engineer by continuously learning, building, and solving real-world problems.
